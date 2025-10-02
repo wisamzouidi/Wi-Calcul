@@ -1,4 +1,4 @@
-echo "# 🧮 Wi-Calcul
+"# 🧮 Wi-Calcul
 
 **Wi-Calcul** is a modern, responsive, and easy-to-use calculator built with **HTML, CSS, and JavaScript**.  
 It automatically adapts to different screen sizes (PC, tablet, mobile).
